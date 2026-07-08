@@ -1,0 +1,6 @@
+{
+  "name": "Personalized Chat AI",
+  "description": "An interactive, highly personalized AI companion that adapts to custom personas, remembers user profile facts, and tailors conversations to your goals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
